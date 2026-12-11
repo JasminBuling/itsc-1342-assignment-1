@@ -1,0 +1,6 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\jasmi\OneDrive\Desktop\tests> python test_solution.py
+ALL UNIT TESTS PASSED - ASSIGNMENT 1
+PS C:\Users\jasmi\OneDrive\Desktop\tests>
